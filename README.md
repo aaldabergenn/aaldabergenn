@@ -87,9 +87,20 @@ A classification project exploring Decision Tree, KNN, Random Forest, Gradient B
 
 ### Machine Learning for Individualized Warfarin Dosing
 
-**Research manuscript - in revision**
 
-Research exploring missing-data handling and cross-site validation in machine-learning-based warfarin dose prediction. The manuscript and research code are not publicly available.
+**Machine Learning · Healthcare Data · Research**
+
+**Status:** Research manuscript - in revision for journal submission.
+
+A research study investigating whether machine learning models outperform linear regression in predicting initial warfarin dosage.
+
+Using the publicly available **International Warfarin Pharmacogenetics Consortium (IWPC)** dataset, covering **6,037 patients from 22 clinical sites**, we compared eight predictive models and four missing-data handling strategies.
+
+The best-performing ensemble reduced Mean Absolute Error (MAE) by only **0.22 mg/week** compared with linear regression. However, this improvement was not robust across missing-data strategies or when evaluated on previously unseen clinical sites.
+
+**Key finding:** Machine learning did not demonstrate a consistent advantage over linear regression. The results highlight the importance of site-specific validation before deploying predictive models in clinical practice.
+
+*The manuscript is currently being revised for journal submission. Research code is not publicly available.*
 
 ## Tools & Skills
 

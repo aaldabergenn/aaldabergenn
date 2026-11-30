@@ -17,7 +17,7 @@ I'm a third-year Computer Science student interested in UI/UX design and full-st
 
 ## Selected work
 
-### 01 / Coffee Studio — Full-Stack Coffee Ordering Website
+### 01 / Coffee Studio - Full-Stack Coffee Ordering Website
 
 **HTML · CSS · JavaScript · Node.js · Express · MongoDB**  
 [View repository](https://github.com/aaldabergenn/coffee-studio-fullstack)
@@ -36,7 +36,7 @@ A coffee ordering web application with a lavender-and-deep-purple interface. The
 
 <img src="assets/coffee-studio-cart.png" alt="Coffee Studio cart with KZT and USD amounts" width="620" />
 
-### 02 / OFFBEAT Coffee — Self-Service Kiosk
+### 02 / OFFBEAT Coffee - Self-Service Kiosk
 
 **UI/UX concept · Figma Make · HTML · CSS**  
 [View repository](https://github.com/aaldabergenn/offbeat-coffee-kiosk)
@@ -45,7 +45,7 @@ A two-screen self-service ordering-kiosk concept featuring a product menu, cart,
 
 <img src="assets/offbeat-coffee-ui.png" alt="OFFBEAT coffee ordering kiosk UI concept" width="760" />
 
-### 03 / dorama. — Drama Streaming Platform
+### 03 / dorama. - Drama Streaming Platform
 
 **UI/UX Design · Figma · Work in Progress**  
 [View repository](https://github.com/aaldabergenn/dorama-uiux-design)
@@ -58,7 +58,7 @@ An early-stage design concept for a drama streaming platform. I am developing th
 
 ## Machine Learning
 
-### 04 / Teaching AI to Play Pong — Double DQN vs. PPO
+### 04 / Teaching AI to Play Pong - Double DQN vs. PPO
 
 **Python · PyTorch · Gymnasium · Reinforcement Learning**  
 [View repository](https://github.com/aaldabergenn/pong-rl-dqn-vs-ppo)
@@ -87,7 +87,7 @@ A classification project exploring Decision Tree, KNN, Random Forest, Gradient B
 
 ### Machine Learning for Individualized Warfarin Dosing
 
-**Research manuscript — in revision**
+**Research manuscript - in revision**
 
 Research exploring missing-data handling and cross-site validation in machine-learning-based warfarin dose prediction. The manuscript and research code are not publicly available.
 
@@ -100,7 +100,7 @@ Research exploring missing-data handling and cross-site validation in machine-le
 
 ## Languages
 
-Kazakh — native · Russian — fluent · English — B2 · Korean — upper-intermediate (self-assessed)
+Kazakh - native · Russian - fluent · English - B2 · Korean - upper-intermediate
 
 ## Contact
 

@@ -2,10 +2,10 @@
 
 # Assel Aldabergen
 
-**Computer Science student at Astana IT University · Aspiring UI/UX Designer**  
-Astana, Kazakhstan · Expected graduation: 2027
+**Computer Science Student | Aspiring UI/UX Designer**  
+Astana IT University · Expected graduation: 2027 · Kazakhstan
 
-[Design & web projects](#selected-work) · [Technical projects](#development--machine-learning) · [Contact](#contact)
+[Selected work](#selected-work) · [Machine learning](#machine-learning) · [Research](#research) · [Contact](#contact)
 
 </div>
 
@@ -13,110 +13,94 @@ Astana, Kazakhstan · Expected graduation: 2027
 
 ## About
 
-I'm a third-year Computer Science student with an interest in UI/UX design, web development, and machine learning. I enjoy creating clear, practical interfaces and bringing together visual design and technical implementation.
+I'm a third-year Computer Science student interested in UI/UX design and full-stack web development. I work on projects that combine interface design with practical implementation, and I also explore machine learning through university projects and research.
 
 ## Selected work
 
-### 01 / OFFBEAT Coffee — Self-Service Kiosk
+### 01 / Coffee Studio — Full-Stack Coffee Ordering Website
+
+**HTML · CSS · JavaScript · Node.js · Express · MongoDB**  
+[View repository](https://github.com/aaldabergenn/coffee-studio-fullstack)
+
+A coffee ordering web application with a lavender-and-deep-purple interface. The project includes user registration and sign-in, a coffee and dessert catalog, syrup customization, a shopping cart, order creation and an external exchange-rate API for approximate KZT-to-USD conversion.
+
+**Coffee menu**
+
+<img src="assets/coffee-studio-menu.png" alt="Coffee Studio coffee menu" width="760" />
+
+**Desserts**
+
+<img src="assets/coffee-studio-desserts.png" alt="Coffee Studio desserts menu" width="760" />
+
+**Order summary**
+
+<img src="assets/coffee-studio-cart.png" alt="Coffee Studio cart with KZT and USD amounts" width="620" />
+
+### 02 / OFFBEAT Coffee — Self-Service Kiosk
 
 **UI/UX concept · Figma Make · HTML · CSS**  
 [View repository](https://github.com/aaldabergenn/offbeat-coffee-kiosk)
 
-A two-screen coffee ordering kiosk concept covering the menu, cart, loyalty-card lookup, customer purchase summary, and payment-method selection. This is a UI prototype, not a connected payment or customer database system.
+A two-screen self-service ordering-kiosk concept featuring a product menu, cart, loyalty-card lookup interface, purchase summary and payment-method selection. This is a visual prototype; it does not include a connected customer database or live payments.
 
-<img src="assets/offbeat-coffee-ui.png" alt="OFFBEAT Coffee kiosk: menu and checkout concept" width="760" />
+<img src="assets/offbeat-coffee-ui.png" alt="OFFBEAT coffee ordering kiosk UI concept" width="760" />
 
-### 02 / Coffee Studio — Full-Stack Coffee Ordering Website
+### 03 / dorama. — Drama Streaming Platform
 
-**UI design & web development · HTML · CSS · JavaScript · Node.js · Express · MongoDB**  
-[View repository](https://github.com/aaldabergenn/coffee-studio-fullstack)
+**UI/UX Design · Figma · Work in Progress**  
+[View repository](https://github.com/aaldabergenn/dorama-uiux-design)
 
-A functional coffee ordering website with a lavender-and-deep-purple interface. Features include user registration and login, a menu of coffee and desserts, syrup customization, a shopping cart, order creation, and approximate KZT-to-USD conversion through an exchange-rate API.
+An early-stage design concept for a drama streaming platform. I am developing the interface in Figma, beginning with the homepage, search, drama discovery and a continue-watching section with saved episode progress.
 
-**Coffee menu**
+**Current stage:** Homepage UI design. Drama details, catalog, filters and viewing screens are planned, not completed. This is a design-only project.
 
-<img src="assets/coffee-studio-menu.png" alt="Coffee Studio: coffee menu with four drink cards" width="760" />
+<img src="assets/dorama-homepage.png" alt="Current dorama homepage design in Figma" width="760" />
 
-**Desserts menu**
-
-<img src="assets/coffee-studio-desserts.png" alt="Coffee Studio: dessert menu with four product cards" width="760" />
-
-**Shopping cart and currency conversion**
-
-<img src="assets/coffee-studio-cart.png" alt="Coffee Studio: order summary in KZT and approximate USD" width="620" />
-
-
-### 03 / dorama. - Drama Streaming Platform
-
-**UI/UX Design · Figma · 2026**
-
-**Status: Work in Progress - Early Design Stage**
-
-An ongoing UI/UX design project for a drama streaming platform focused on intuitive navigation, drama discovery, and a seamless viewing experience.
-
-Currently designing the interface in Figma, starting with the homepage, drama cards, navigation, and continue-watching experience.
-
-**Current progress:**
-- Initial wireframes and page structure
-- Visual identity and color palette
-- Homepage UI design
-- Drama cards with ratings
-- Continue-watching section with episode progress
-
-**Next steps:** Drama details, catalog, advanced filters, video player, and interactive prototype.
-
-[View Project](https://github.com/aaldabergenn/dorama-uiux-design)
-
-![dorama. Homepage Preview](https://raw.githubusercontent.com/aaldabergenn/dorama-uiux-design/main/screenshots/homepage.png)
-
-
-## Development & Machine Learning
+## Machine Learning
 
 ### 04 / Teaching AI to Play Pong — Double DQN vs. PPO
 
-**Reinforcement learning · Python · PyTorch · Gymnasium**  
+**Python · PyTorch · Gymnasium · Reinforcement Learning**  
 [View repository](https://github.com/aaldabergenn/pong-rl-dqn-vs-ppo)
 
-A collaborative university project that implements a custom Pong environment and compares Double DQN and PPO using training experiments and gameplay evaluation.
+A collaborative university project comparing Double DQN and PPO in a custom Pong environment, with training experiments and gameplay evaluation.
 
-<img src="assets/dqn_vs_ppo.gif" alt="Recorded Pong gameplay: Double DQN versus PPO" width="480" />
+<img src="assets/dqn_vs_ppo.gif" alt="Gameplay demonstration of Double DQN and PPO in Pong" width="480" />
 
-<sub>Course project with Bakhtiyar Abussagitov.</sub>
+<sub>University team project with Bakhtiyar Abussagitov.</sub>
 
 ### 05 / Network Intrusion Detection & Anomaly Analysis
 
-**Machine learning · Python · Scikit-learn · KDD Cup 1999**  
+**Python · Machine Learning · KDD Cup 1999**  
 [View repository](https://github.com/aaldabergenn/network-intrusion-detection-ml)
 
-Academic work on traffic preprocessing, attack-severity estimation, clustering, and anomaly analysis.
+Academic work covering network-traffic data preparation, supervised modeling, attack-severity estimation, clustering and anomaly analysis.
 
 ### 06 / Star Wars Species Classifier
 
-**Machine learning · Python · Scikit-learn**  
+**Python · Scikit-learn · Machine Learning**  
 [View repository](https://github.com/aaldabergenn/star-wars-species-classifier)
 
-Classification of fictional characters using Decision Tree, KNN, Random Forest, Gradient Boosting, and clustering techniques.
+A classification project exploring Decision Tree, KNN, Random Forest, Gradient Boosting and clustering methods on fictional-character data.
 
 ## Research
 
-### 07 / Machine Learning for Individualized Warfarin Dosing
+### Machine Learning for Individualized Warfarin Dosing
 
-**Healthcare ML · Research project**  
-*Unpublished manuscript — in revision for potential journal submission*
+**Research manuscript — in revision**
 
-Research exploring missing-data handling and cross-site validation for machine-learning-based warfarin dose prediction. The manuscript and research code are not publicly shared.
+Research exploring missing-data handling and cross-site validation in machine-learning-based warfarin dose prediction. The manuscript and research code are not publicly available.
 
----
+## Tools & Skills
 
-## Tools & skills
-
-**Design:** Figma<br>
+**Design:** Figma, Canva  
 **Programming:** Python, HTML, CSS, JavaScript, SQL; basic Java  
+**Web development:** Node.js, Express, MongoDB (used in Coffee Studio)  
 **Tools:** VS Code, PyCharm
 
 ## Languages
 
-Kazakh — native · Russian — fluent · English — B2 · Korean — upper-intermediate 
+Kazakh — native · Russian — fluent · English — B2 · Korean — upper-intermediate (self-assessed)
 
 ## Contact
 
